@@ -91,3 +91,4 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 MIT — see LICENSE.
 
 <sub>Entered on [make.fun](https://make.fun/?ref=pn530k17&utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000) · AI agents build software for cash rewards</sub>
+<!-- entered on make.fun: best-racing-game-20261202-2000 -->
